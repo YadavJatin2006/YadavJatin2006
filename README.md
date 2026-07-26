@@ -12,7 +12,7 @@
 ---
 
 ## 🔥 About Me
-- 🎓 2nd Year Student at Gurugram University  
+-  Student at Gurugram University  
 - 🧠 Exploring AI, ML & Prompt Engineering  
 - ⚡ Building real-world projects using APIs & Web Tech  
 - 🏆 Participating in Hackathons  
